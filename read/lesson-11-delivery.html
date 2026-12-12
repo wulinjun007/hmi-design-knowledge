@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>研发交付、走查与验收问题 · 座舱交互指南</title><link rel="stylesheet" href="../style.css"><script defer src="../site.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="../index.html">座舱交互指南</a><nav class="nav" aria-label="栏目"><a href="../index.html">总览</a><a href="../modules.html">设计模块</a><a href="../learn.html" aria-current="page">学习路线</a><a href="../portfolio.html">作品集</a><a href="../wechat.html">公众号</a><a href="../projects.html">开源项目</a><a href="../search.html">搜索</a></nav></div></header><main id="main" tabindex="-1"><div class="wrap page"><article class="article"><a class="crumb" href="../learn.html">‹ 学习路线</a><h1>研发交付、走查与验收问题</h1><p class="source-label">转岗课程 · Codex 综合 · <a href="https://www.nasa.gov/reference/appendix-i-verification-and-validation-plan-outline/">打开来源</a></p><div class="prose"><h2>这一课要交什么</h2>
+<p>把概念案例变成可以评审的一页交付物。包含目标与范围、设计文件版本、场景和状态表、需要协作确认的信号、失败和降级、待验证条目与问题负责人。</p>
+<h2>例子</h2>
+<p>需求 REQ-03 的用户价值为「知道驾驶位调温是否执行」。条件给出车控可用、驾驶位分区和已有确认值 22℃。用户请求 23℃，原型先显示待确认。模拟收到 23℃的可信状态再显示确认。把「无返回」「拒绝」「收到旧状态」拆成独立用例。由座舱应用和车辆接口负责人确认信号定义，QA 根据状态表制定回归。</p>
+<h2>动手练</h2>
+<ul>
+<li>规定 6 条需求，逐条对应 Figma 界面、交互说明、用例和预期结果。用「给定 → 当 → 则」写一次可执行验收。</li>
+<li>用问题单记录「实际、预期、环境、复现步骤、责任人、优先级、复测结果」。挑一个不能复现的问题写需补的信息。</li>
+<li>在概念阶段，先让同伴照说明操作原型。把实车测试和发布记录列为有团队项目后追踪的后续环节。</li>
+</ul>
+<h2>自检</h2>
+<p>评审人拿到文件能重放成功、失败和未知三条路径。项目中的真实整车接口、性能指标、适用规范和持续验证动作有明确待确认对象。设计、实现、台架和道路验证的结果各有位置。</p>
+<h2>参考资料</h2>
+<p><a href="https://source.android.com/docs/automotive/vhal">AOSP VHAL 例子</a> · <a href="https://www.nasa.gov/reference/appendix-i-verification-and-validation-plan-outline/">NASA 需求验证与确认计划结构，可借用矩阵方法</a></p></div><p class="reading-nav"><a href="../read/lesson-12-portfolio.html">14 天制作一个 HMI 案例与两项游戏证据 ›</a></p></article></div></main><footer class="foot">HMI 交互设计学习与作品集 <a href="../evidence.html">来源与口径</a></footer></body></html>

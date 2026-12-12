@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>分配中控、仪表、HUD 与物理控制 · 座舱交互指南</title><link rel="stylesheet" href="../style.css"><script defer src="../site.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="../index.html">座舱交互指南</a><nav class="nav" aria-label="栏目"><a href="../index.html">总览</a><a href="../modules.html">设计模块</a><a href="../learn.html" aria-current="page">学习路线</a><a href="../portfolio.html">作品集</a><a href="../wechat.html">公众号</a><a href="../projects.html">开源项目</a><a href="../search.html">搜索</a></nav></div></header><main id="main" tabindex="-1"><div class="wrap page"><article class="article"><a class="crumb" href="../learn.html">‹ 学习路线</a><h1>分配中控、仪表、HUD 与物理控制</h1><p class="source-label">转岗课程 · Codex 综合 · <a href="https://source.android.com/docs/automotive/audio/volume-management">打开来源</a></p><div class="prose"><h2>这一课要交什么</h2>
+<p>做一张多屏职责表和一张冲突时序图。列出「使用人、信息、主显示位置、辅助提示、优先级、结束条件、能否操作」。按仪表、中控、HUD、语音、物理键分列，副驾屏视车型加入。</p>
+<h2>例子</h2>
+<p>中控负责空调任务，语音可以接收指令和确认。仪表与 HUD 的展示由车型职责、可读性和系统规则决定，练习中默认不占用驾驶信息区域。若导航提示与普通空调成功反馈重叠，可以保留中控状态并延迟或省略语音播报。若副驾与驾驶者并发操作，用相同分区还是不同分区决定是否存在冲突。</p>
+<h2>动手练</h2>
+<ul>
+<li>用「导航转弯、空调目标变化、来电、系统告警」做 4 个事件卡。随机叠加事件，在图中标出出现顺序、保留位置、恢复方式。</li>
+<li>来自物理旋钮的变更也通过可信状态反映到对应分区。用 Figma 变量或分支帧模拟中控和语音同时收到更新。</li>
+<li>假设低配车型没有 HUD，标明还能顺利交付哪些体验。</li>
+</ul>
+<h2>自检</h2>
+<p>每条关键消息有主渠道与结束条件。跨屏读数来自同一确认规则，核心驾驶提示的优先级和权限规则向整车团队确认。站在乘客和驾驶者角度各重放一次流程。</p>
+<h2>参考资料</h2>
+<p><a href="https://developer.android.com/design/ui/cars/guides/foundations/design-principles">Google 车载设计原则</a> · <a href="https://source.android.com/docs/automotive/audio/volume-management">AAOS 音频音量与优先级示例</a> · <a href="https://www.iso.org/standard/62784.html">ISO 15008 公布的适用和排除范围</a></p></div><p class="reading-nav"><a href="../read/lesson-09-components.html">把游戏组件经验迁移到车载设计规范 ›</a></p></article></div></main><footer class="foot">HMI 交互设计学习与作品集 <a href="../evidence.html">来源与口径</a></footer></body></html>

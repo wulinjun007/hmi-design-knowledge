@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>泊车与充电：覆盖开始、失败和结束 · 座舱交互指南</title><link rel="stylesheet" href="../style.css"><script defer src="../site.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="../index.html">座舱交互指南</a><nav class="nav" aria-label="栏目"><a href="../index.html">总览</a><a href="../modules.html" aria-current="page">设计模块</a><a href="../learn.html">学习路线</a><a href="../portfolio.html">作品集</a><a href="../wechat.html">公众号</a><a href="../projects.html">开源项目</a><a href="../search.html">搜索</a></nav></div></header><main id="main" tabindex="-1"><div class="wrap page"><article class="article"><a class="crumb" href="../modules.html">‹ 设计模块</a><h1>泊车与充电：覆盖开始、失败和结束</h1><p class="source-label">原创专题 · HMI 交互设计</p><div class="prose"><h2>场景与决策</h2>
+<p>用户计划到站充电，看到一个空闲充电点后开始导航；到站后仍可能遇到设备不可用、连接未完成、支付失败或充电中断。地图服务显示的空闲信息和现场状态可能不同步。</p>
+<div class="table-wrap"><table><thead><tr>
+<th>环节</th><th>用户需要的信息</th><th>异常与下一步</th>
+</tr></thead><tbody>
+<tr>
+<td>选择站点</td><td>距离、接口、数据更新时间</td><td>状态未知时标记并提供备选</td>
+</tr>
+<tr>
+<td>到站连接</td><td>按现场提示连接与确认</td><td>未连接时说明待确认项</td>
+</tr>
+<tr>
+<td>充电中</td><td>当前状态与可获得的进度信息</td><td>中断时说明状态及可联系对象</td>
+</tr>
+<tr>
+<td>结束</td><td>是否已停止、后续操作提示</td><td>费用或断连未确认时单独说明</td>
+</tr>
+</tbody></table></div>
+<p>练习中把站点和车辆数据标为模拟；真实电价、接口兼容性、充电状态与安全提示需由运营商和车型提供。</p>
+<h2>动手练与验收</h2>
+<p>画出选择站点、到站、连接、充电、结束五阶段，并补「空位过期」「启动失败」「充电中断」三条分支。请同伴逐阶段指出用户知道什么、仍不知道什么和下一步能做什么。</p>
+<p><a href="https://developer.android.com/design/ui/cars/guides/foundations/cal">Android 车载模板：停车与充电场景</a> · <a href="https://developer.android.com/design/ui/cars/design-kit">Google 车载设计套件与样例</a></p></div><p class="reading-nav"><a href="../read/lesson-06-state.html">用状态机处理空调响应与异常 ›</a></p></article></div></main><footer class="foot">HMI 交互设计学习与作品集 <a href="../evidence.html">来源与口径</a></footer></body></html>

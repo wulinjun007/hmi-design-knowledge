@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>驾驶注意力、车况约束与规范边界 · 座舱交互指南</title><link rel="stylesheet" href="../style.css"><script defer src="../site.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="../index.html">座舱交互指南</a><nav class="nav" aria-label="栏目"><a href="../index.html">总览</a><a href="../modules.html">设计模块</a><a href="../learn.html" aria-current="page">学习路线</a><a href="../portfolio.html">作品集</a><a href="../wechat.html">公众号</a><a href="../projects.html">开源项目</a><a href="../search.html">搜索</a></nav></div></header><main id="main" tabindex="-1"><div class="wrap page"><article class="article"><a class="crumb" href="../learn.html">‹ 学习路线</a><h1>驾驶注意力、车况约束与规范边界</h1><p class="source-label">转岗课程 · Codex 综合 · <a href="https://source.android.com/docs/automotive/driver_distraction/car_uxr">打开来源</a></p><div class="prose"><h2>这一课要交什么</h2>
+<p>做一张「人物 × 车况 × 任务 × 提示或限制 × 验证方法」矩阵。先覆盖驾驶者、副驾、驻车、临时零速等待、行驶、车辆状态未知。</p>
+<h2>规则从哪里来</h2>
+<p>驾驶注意力有视觉、手动和认知三个维度。座舱原型需要考虑使用频率、任务耗时、提示打断、权限变化和驾驶优先级。AAOS 示范如何分驻车、零速等待、行驶，配置依版本、地区与车型而变。ISO 15008 公开摘要涵盖特定行驶中车载动态视觉显示的图像质量与可读性，并列出 HUD、地图等排除项。中国现行 GB 4094-2016 的对象是操纵件、指示器和信号装置的标志。作品集引用时写清来源范围，车型项目的适用性由项目团队核对。</p>
+<h2>例子</h2>
+<p>车处于等待红灯时车速为零。概念设计按车况限制处理，继续隐藏长文本输入。若系统随后确认驻车，允许用户从先前的任务草稿继续。长列表、手写输入和高优先级告警分开定义。</p>
+<h2>动手练与自检</h2>
+<ul>
+<li>将「调温度」「录入完整地址」「读取导航下一个转弯」分别填入矩阵，说明允许、简化、暂停或限制的设计理由。</li>
+<li>验收至少覆盖「驻车转行驶中」「车况未知」「恢复驻车」三条分支。每个结论都有平台规则或设计假设标签。</li>
+<li>在模拟器或安全静止的环境评估信息理解，记录后续台架、整车验证需求。</li>
+</ul>
+<h2>参考资料</h2>
+<p><a href="https://www.nhtsa.gov/human-factors/human-factors-program-areas">NHTSA 人因与驾驶分心</a> · <a href="https://source.android.com/docs/automotive/driver_distraction/car_uxr">AAOS 驾驶状态与限制规则</a> · <a href="https://www.iso.org/standard/62784.html">ISO 15008 的范围</a> · <a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6BEE6880DF7B6DAE8627F795263B7316">国家标准 GB 4094-2016</a></p></div><p class="reading-nav"><a href="../read/lesson-05-flow.html">信息架构与低注意力任务流 ›</a></p></article></div></main><footer class="foot">HMI 交互设计学习与作品集 <a href="../evidence.html">来源与口径</a></footer></body></html>

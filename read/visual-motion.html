@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>视觉与动效：让状态一眼可辨 · 座舱交互指南</title><link rel="stylesheet" href="../style.css"><script defer src="../site.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="../index.html">座舱交互指南</a><nav class="nav" aria-label="栏目"><a href="../index.html">总览</a><a href="../modules.html" aria-current="page">设计模块</a><a href="../learn.html">学习路线</a><a href="../portfolio.html">作品集</a><a href="../wechat.html">公众号</a><a href="../projects.html">开源项目</a><a href="../search.html">搜索</a></nav></div></header><main id="main" tabindex="-1"><div class="wrap page"><article class="article"><a class="crumb" href="../modules.html">‹ 设计模块</a><h1>视觉与动效：让状态一眼可辨</h1><p class="source-label">原创专题 · HMI 交互设计</p><div class="prose"><h2>场景与决策</h2>
+<p>用户开启座椅加热，界面既要表示请求中，也要表示车辆已确认或暂不可用。颜色可辅助区分，不能成为唯一线索；对真实车型还需考虑屏幕、眩光和观察距离。</p>
+<div class="table-wrap"><table><thead><tr>
+<th>状态</th><th>可观察表达</th><th>设计目的</th>
+</tr></thead><tbody>
+<tr>
+<td>未开启</td><td>图标加「关闭」</td><td>避免仅靠灰色判断</td>
+</tr>
+<tr>
+<td>设置中</td><td>图标加「正在设置」及轻量等待反馈</td><td>防止误以为已经完成</td>
+</tr>
+<tr>
+<td>已确认</td><td>图标加档位文字</td><td>明确当前已知状态</td>
+</tr>
+<tr>
+<td>不可用</td><td>说明原因或状态未知</td><td>给出下一步或恢复条件</td>
+</tr>
+</tbody></table></div>
+<p>用有限动效表现状态变化；与车辆安全相关的信息、显示方式和视觉指标需按车型、硬件及适用规范评审。此处为界面方法，不宣称满足量产法规。</p>
+<h2>动手练与验收</h2>
+<p>画四个组件状态并标注文字、图标、触发和退出条件。将画面转灰度后让同伴识别每个状态；记录看错之处，再补文本、形状或层级。</p>
+<p><a href="https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html">W3C：不要只依靠颜色表达信息</a> · <a href="https://developer.android.com/design/ui/cars/design-kit">Android 车载设计套件</a></p></div><p class="reading-nav"><a href="../read/lesson-09-components.html">把游戏组件经验迁移到车载设计规范 ›</a></p></article></div></main><footer class="foot">HMI 交互设计学习与作品集 <a href="../evidence.html">来源与口径</a></footer></body></html>

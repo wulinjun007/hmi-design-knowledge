@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>车况与车辆信号：从请求到确认 · 座舱交互指南</title><link rel="stylesheet" href="../style.css"><script defer src="../site.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="../index.html">座舱交互指南</a><nav class="nav" aria-label="栏目"><a href="../index.html">总览</a><a href="../modules.html" aria-current="page">设计模块</a><a href="../learn.html">学习路线</a><a href="../portfolio.html">作品集</a><a href="../wechat.html">公众号</a><a href="../projects.html">开源项目</a><a href="../search.html">搜索</a></nav></div></header><main id="main" tabindex="-1"><div class="wrap page"><article class="article"><a class="crumb" href="../modules.html">‹ 设计模块</a><h1>车况与车辆信号：从请求到确认</h1><p class="source-label">原创专题 · HMI 交互设计</p><div class="prose"><h2>场景与决策</h2>
+<p>用户把主驾空调目标从 22℃ 调为 23℃。界面立即显示请求反馈，但车辆尚未确认前，不应把指令发出当成执行成功。这里的温度是<strong>目标设定值</strong>，不代表车内空气已达到该温度。</p>
+<div class="table-wrap"><table><thead><tr>
+<th>阶段</th><th>界面示例</th><th>下一步</th>
+</tr></thead><tbody>
+<tr>
+<td>请求中</td><td>正在设置 23℃；最近确认 22℃</td><td>等待状态返回</td>
+</tr>
+<tr>
+<td>已确认</td><td>目标温度 23℃</td><td>展示车辆已确认的值</td>
+</tr>
+<tr>
+<td>拒绝或超时</td><td>未能设置 / 暂未确认</td><td>保留可信状态，给出可执行的下一步</td>
+</tr>
+<tr>
+<td>信号未知</td><td>状态暂不可用</td><td>避免声称成功，恢复后重新同步</td>
+</tr>
+</tbody></table></div>
+<p>连续点击、跨区调温、返回迟到和物理按键操作都应列入状态表。超时时间、请求排序与车辆属性以项目工程约定为准；原型中的事件均为模拟。</p>
+<h2>动手练与验收</h2>
+<p>画出状态转换表与一条可点击流程；让同伴触发成功、拒绝、超时、迟到反馈四种情况，能说清请求值和最近确认值，并复现最终界面。</p>
+<p><a href="https://source.android.com/docs/automotive/vhal">车辆属性读写与订阅：AOSP VHAL</a> · <a href="https://source.android.com/docs/automotive/vhal/special-properties">暖通与分区属性示例</a></p></div><p class="reading-nav"><a href="../read/lesson-06-state.html">用状态机处理空调响应与异常 ›</a></p></article></div></main><footer class="foot">HMI 交互设计学习与作品集 <a href="../evidence.html">来源与口径</a></footer></body></html>

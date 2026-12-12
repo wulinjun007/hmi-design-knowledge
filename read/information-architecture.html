@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>信息架构：高频任务与可恢复流程 · 座舱交互指南</title><link rel="stylesheet" href="../style.css"><script defer src="../site.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="../index.html">座舱交互指南</a><nav class="nav" aria-label="栏目"><a href="../index.html">总览</a><a href="../modules.html" aria-current="page">设计模块</a><a href="../learn.html">学习路线</a><a href="../portfolio.html">作品集</a><a href="../wechat.html">公众号</a><a href="../projects.html">开源项目</a><a href="../search.html">搜索</a></nav></div></header><main id="main" tabindex="-1"><div class="wrap page"><article class="article"><a class="crumb" href="../modules.html">‹ 设计模块</a><h1>信息架构：高频任务与可恢复流程</h1><p class="source-label">原创专题 · HMI 交互设计</p><div class="prose"><h2>场景与决策</h2>
+<p>驾驶者正在导航，想降低主驾温度；更少打断的入口可以是固定区域的快捷控件，而完整面板用于更多设置。不同车型的硬件按键、屏幕位置和功能支持需单独核对。</p>
+<div class="table-wrap"><table><thead><tr>
+<th>任务</th><th>候选入口</th><th>设计时要回答</th>
+</tr></thead><tbody>
+<tr>
+<td>调整常用温度</td><td>底部快捷控件或物理键</td><td>当前分区和目标值是否清楚？</td>
+</tr>
+<tr>
+<td>复杂空调设置</td><td>完整设置面板</td><td>返回导航时保留了什么？</td>
+</tr>
+<tr>
+<td>输入长地址</td><td>导航目的地页面</td><td>车况改变时如何暂停与恢复？</td>
+</tr>
+</tbody></table></div>
+<p>标出用户动作、系统响应、反馈、返回点；涉及行驶限制时注明平台规则与产品假设。Google 模板任务流的步数要求只适用于相应平台和场景，不是全部车机的统一法规。</p>
+<h2>动手练与验收</h2>
+<p>画首页到调温的两条路径，加上行驶限制与被导航打断两条分支。找一人按任务尝试，记录首次入口、误触和返回去向；另一入口改变状态后，检查两处是否显示一致。</p>
+<p><a href="https://developer.android.com/design/ui/cars/guides/foundations/design-principles">Android for Cars 设计原则</a> · <a href="https://developer.android.com/design/ui/cars/guides/ux-requirements/plan-task-flows">模板任务流规则</a></p></div><p class="reading-nav"><a href="../read/lesson-05-flow.html">信息架构与低注意力任务流 ›</a></p></article></div></main><footer class="foot">HMI 交互设计学习与作品集 <a href="../evidence.html">来源与口径</a></footer></body></html>

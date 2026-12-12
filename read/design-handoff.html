@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>设计交付：把状态写成可实现、可验收的规则 · 座舱交互指南</title><link rel="stylesheet" href="../style.css"><script defer src="../site.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="../index.html">座舱交互指南</a><nav class="nav" aria-label="栏目"><a href="../index.html">总览</a><a href="../modules.html" aria-current="page">设计模块</a><a href="../learn.html">学习路线</a><a href="../portfolio.html">作品集</a><a href="../wechat.html">公众号</a><a href="../projects.html">开源项目</a><a href="../search.html">搜索</a></nav></div></header><main id="main" tabindex="-1"><div class="wrap page"><article class="article"><a class="crumb" href="../modules.html">‹ 设计模块</a><h1>设计交付：把状态写成可实现、可验收的规则</h1><p class="source-label">原创专题 · HMI 交互设计</p><div class="prose"><h2>场景与决策</h2>
+<p>交付「座椅加热」控件时，一张默认界面无法说明用户反复点击、请求被拒或车辆上报变化后的处理。设计师需要与工程和测试确认事件来源、时序、异常与责任人。</p>
+<div class="table-wrap"><table><thead><tr>
+<th>字段</th><th>填写示例</th>
+</tr></thead><tbody>
+<tr>
+<td>前置条件</td><td>系统确认座椅加热可用，当前档位为 0</td>
+</tr>
+<tr>
+<td>触发动作</td><td>用户点击升档</td>
+</tr>
+<tr>
+<td>请求与反馈</td><td>发起设置请求；等待车辆或服务状态更新</td>
+</tr>
+<tr>
+<td>失败处理</td><td>显示未确认或失败，保留最近可信状态</td>
+</tr>
+<tr>
+<td>验收方法</td><td>模拟成功、拒绝、超时、外部状态变化并核对画面</td>
+</tr>
+</tbody></table></div>
+<p>上表是概念合同示例；接口字段、超时阈值及是否允许重试由具体项目联合确认。把「已确认」「待确认」「原型假设」分开标识。</p>
+<h2>动手练与验收</h2>
+<p>给一个组件提交状态图、交互稿、事件与验收表。请他人按表复现三条异常，无法判断结果的地方补充触发条件、显示文案和负责确认的人。</p>
+<p><a href="https://source.android.com/docs/automotive/vhal">AOSP 车辆硬件抽象层</a> · <a href="https://www.nasa.gov/reference/appendix-i-verification-and-validation-plan-outline/">NASA 验证与确认计划结构</a></p></div><p class="reading-nav"><a href="../read/lesson-11-delivery.html">研发交付、走查与验收问题 ›</a></p></article></div></main><footer class="foot">HMI 交互设计学习与作品集 <a href="../evidence.html">来源与口径</a></footer></body></html>

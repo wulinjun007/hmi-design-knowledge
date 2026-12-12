@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>信息架构与低注意力任务流 · 座舱交互指南</title><link rel="stylesheet" href="../style.css"><script defer src="../site.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="../index.html">座舱交互指南</a><nav class="nav" aria-label="栏目"><a href="../index.html">总览</a><a href="../modules.html">设计模块</a><a href="../learn.html" aria-current="page">学习路线</a><a href="../portfolio.html">作品集</a><a href="../wechat.html">公众号</a><a href="../projects.html">开源项目</a><a href="../search.html">搜索</a></nav></div></header><main id="main" tabindex="-1"><div class="wrap page"><article class="article"><a class="crumb" href="../learn.html">‹ 学习路线</a><h1>信息架构与低注意力任务流</h1><p class="source-label">转岗课程 · Codex 综合 · <a href="https://developer.android.com/design/ui/cars/guides/ux-requirements/plan-task-flows">打开来源</a></p><div class="prose"><h2>这一课要交什么</h2>
+<p>输出一张车控功能图和两条可点击路径。流程节点写成「用户动作 → 系统响应 → 用户如何知道结果」。功能图至少覆盖常用入口、空调设置页、分区切换、返回与退出。</p>
+<h2>例子</h2>
+<p>对照「从主页进入完整空调面板」和「用底栏快捷控件切换温度」。前者支持较复杂调节，后者适合高频单一任务。模拟在导航全屏时被打断，记录是否保留当前输入、返回原页面还是回到安全的默认状态。Google 任务流步数有明确模板范围，自己原型只记任务成功率、操作数和打断状态作为学习指标。</p>
+<h2>动手练</h2>
+<ul>
+<li>用 2 个信息层级区分高频和低频能力。逐一检查暂停中、失败中、部分成功时，返回会到哪里。</li>
+<li>让另一人从首页点击完成任务。记录首次选择入口、实际路径、误判位置和是否能确认结果。</li>
+<li>把关键界面放在一起对比，删掉至少一个重复入口或解释为什么保留。</li>
+</ul>
+<h2>自检</h2>
+<p>同一功能多入口进入后，目标状态一致。审核人能找到行驶中允许的主要路径、限制路径和打断后一条恢复路径。</p>
+<h2>参考资料</h2>
+<p><a href="https://developer.android.com/design/ui/cars/guides/foundations/design-principles">Google 车载交互原则</a> · <a href="https://developer.android.com/design/ui/cars/guides/ux-requirements/plan-task-flows">Google 车载任务流与平台步数规则</a></p></div><p class="reading-nav"><a href="../read/lesson-06-state.html">用状态机处理空调响应与异常 ›</a></p></article></div></main><footer class="foot">HMI 交互设计学习与作品集 <a href="../evidence.html">来源与口径</a></footer></body></html>

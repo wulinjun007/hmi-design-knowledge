@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>认识智能座舱与车辆信号 · 座舱交互指南</title><link rel="stylesheet" href="../style.css"><script defer src="../site.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="../index.html">座舱交互指南</a><nav class="nav" aria-label="栏目"><a href="../index.html">总览</a><a href="../modules.html">设计模块</a><a href="../learn.html" aria-current="page">学习路线</a><a href="../portfolio.html">作品集</a><a href="../wechat.html">公众号</a><a href="../projects.html">开源项目</a><a href="../search.html">搜索</a></nav></div></header><main id="main" tabindex="-1"><div class="wrap page"><article class="article"><a class="crumb" href="../learn.html">‹ 学习路线</a><h1>认识智能座舱与车辆信号</h1><p class="source-label">转岗课程 · Codex 综合 · <a href="https://source.android.com/docs/automotive/vhal">打开来源</a></p><div class="prose"><h2>这一课要交什么</h2>
+<p>画一张「用户 → 中控或语音 → 座舱应用/车控服务 → 车辆能力 → 状态反馈」示意图。一并写明仪表、HUD、方向盘按键、手机 App、座椅或空调执行器分别承担的任务。</p>
+<h2>学会划分职责</h2>
+<p>HMI 解决人和系统之间的输入、解释与反馈。IVI 通常指车载信息娱乐系统，仪表常承担驾驶信息，HUD 是抬头显示形式。车型不同，跨屏信息和实际技术架构各有分工。在 Android Automotive OS 的 VHAL 示例中，可以读取、写入或订阅车载属性。属性是否支持、能否写入、如何分区要按车型确认。</p>
+<h2>例子</h2>
+<p>用户要求右前区温度为 23℃。界面先记录申请的目标，等到符合项目约定的车辆状态后显示确认。适配双区空调时要确认座位分区与同步模式。原型中用模拟事件表达这条链路。</p>
+<h2>动手练与自检</h2>
+<ul>
+<li>把「车机显示了 23℃」「车辆接受指令」「目标温度已设为 23℃」「当前空气已达 23℃」分成四个含义，写出每个含义所需的证据。</li>
+<li>面试自检。90 秒讲清用户从按键到看到结果的路径，再说清两个需跟研发确认的问题。</li>
+<li>验收稿标注模拟信号、车型能力、系统回报和未确认字段的位置。</li>
+</ul>
+<h2>参考资料</h2>
+<p><a href="https://source.android.com/docs/automotive/vhal">AOSP 车辆硬件抽象层</a> · <a href="https://source.android.com/docs/automotive/vhal/special-properties">AOSP 暖通空调属性示例</a></p></div><p class="reading-nav"><a href="../read/lesson-03-research.html">用同一条任务做重庆车型竞品研究 ›</a></p></article></div></main><footer class="foot">HMI 交互设计学习与作品集 <a href="../evidence.html">来源与口径</a></footer></body></html>

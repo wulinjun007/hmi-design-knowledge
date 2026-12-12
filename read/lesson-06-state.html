@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>用状态机处理空调响应与异常 · 座舱交互指南</title><link rel="stylesheet" href="../style.css"><script defer src="../site.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="../index.html">座舱交互指南</a><nav class="nav" aria-label="栏目"><a href="../index.html">总览</a><a href="../modules.html">设计模块</a><a href="../learn.html" aria-current="page">学习路线</a><a href="../portfolio.html">作品集</a><a href="../wechat.html">公众号</a><a href="../projects.html">开源项目</a><a href="../search.html">搜索</a></nav></div></header><main id="main" tabindex="-1"><div class="wrap page"><article class="article"><a class="crumb" href="../learn.html">‹ 学习路线</a><h1>用状态机处理空调响应与异常</h1><p class="source-label">转岗课程 · Codex 综合 · <a href="https://source.android.com/docs/automotive/vhal/special-properties">打开来源</a></p><div class="prose"><h2>这一课要交什么</h2>
+<p>输出一张状态转换表和可触发异常的概念原型。表的字段依次为「前置状态、触发事件、转移条件、用户看到什么、下一步、自检证据」。</p>
+<h2>例子</h2>
+<p>用两个值分别表示「用户目标 23℃」和「车辆最新确认值 22℃」。发送后显示「正在设置 23℃」。车辆确认设定值为 23℃后更新至已确认。车辆拒绝时保留最近确认值并解释可读原因。超时时提示「暂未确认设置」，车辆随后返回可信新状态时才同步。产品和工程需定义事件来源以及超时后的查询策略。</p>
+<h2>动手练</h2>
+<ul>
+<li>画出待机、等待确认、成功、拒绝、超时、未知/不可用六种状态，并为每个状态写一个测试触发器。</li>
+<li>增加连续点击 +1、语音设置 23℃同时触屏设置 24℃、车辆状态迟到三组冲突。用模拟事件顺序或请求编号说明怎样核对新旧。</li>
+<li>再加入切换分区、空调电源关闭、物理按键改变温度、车辆确认但界面进入后台。把最终状态来源写在交付单上。</li>
+</ul>
+<h2>自检</h2>
+<p>原型能演示失败后重试及迟到状态。等待期间同时存在请求值和可信状态。有人能根据表复现一次「请求失败后又收到车辆真实新值」并核查显示。时序和重试次数均标为概念假设，交由工程和 QA 一起确认。</p>
+<h2>参考资料</h2>
+<p><a href="https://source.android.com/docs/automotive/vhal">AOSP 车辆属性的读写和订阅</a> · <a href="https://source.android.com/docs/automotive/vhal/special-properties">AOSP HVAC 分区配置</a></p></div><p class="reading-nav"><a href="../read/lesson-07-voice.html">写可打断的语音交互与音频规则 ›</a></p></article></div></main><footer class="foot">HMI 交互设计学习与作品集 <a href="../evidence.html">来源与口径</a></footer></body></html>

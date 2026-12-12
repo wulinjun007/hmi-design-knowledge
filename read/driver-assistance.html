@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>辅助驾驶：展示能力边界与驾驶责任 · 座舱交互指南</title><link rel="stylesheet" href="../style.css"><script defer src="../site.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="bar"><div class="bar-inner"><a class="brand" href="../index.html">座舱交互指南</a><nav class="nav" aria-label="栏目"><a href="../index.html">总览</a><a href="../modules.html" aria-current="page">设计模块</a><a href="../learn.html">学习路线</a><a href="../portfolio.html">作品集</a><a href="../wechat.html">公众号</a><a href="../projects.html">开源项目</a><a href="../search.html">搜索</a></nav></div></header><main id="main" tabindex="-1"><div class="wrap page"><article class="article"><a class="crumb" href="../modules.html">‹ 设计模块</a><h1>辅助驾驶：展示能力边界与驾驶责任</h1><p class="source-label">原创专题 · HMI 交互设计</p><div class="prose"><h2>场景与决策</h2>
+<p>车辆具备组合驾驶辅助功能。驾驶者开启前需要知道功能是否可用，开启后需要理解当前状态以及自己的责任。不同车型支持的条件、驾驶员监测和提示策略需要按功能手册与工程定义确认。</p>
+<div class="table-wrap"><table><thead><tr>
+<th>示例状态</th><th>概念界面需要回答</th><th>需要联动确认</th>
+</tr></thead><tbody>
+<tr>
+<td>不可用</td><td>为什么现在无法使用？</td><td>可用条件与信号来源</td>
+</tr>
+<tr>
+<td>可开启</td><td>驾驶者如何主动开启？</td><td>误操作与确认策略</td>
+</tr>
+<tr>
+<td>辅助中</td><td>系统正在辅助什么？</td><td>驾驶者仍需持续驾驶和监控</td>
+</tr>
+<tr>
+<td>退出或故障</td><td>状态发生什么变化？</td><td>视觉、声音与信息优先级</td>
+</tr>
+</tbody></table></div>
+<p>以 L2 组合辅助为例，驾驶者仍需保持注意并负责驾驶。不要把辅助描述为「自动驾驶」或用概念稿暗示系统可靠性已验证；真实告警策略必须由项目与安全团队制定。</p>
+<h2>动手练与验收</h2>
+<p>画四态状态图和入口说明；模拟功能退出并观察受试者能否说出当前状态与驾驶者责任。只在静态或仿真环境演示；真实驾驶安全验证不由该练习替代。</p>
+<p><a href="https://www.nhtsa.gov/vehicle-safety/driver-assistance-technologies">NHTSA 驾驶辅助技术说明</a> · <a href="https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-05/Level-of-Automation-052522-tag.pdf">NHTSA 辅助驾驶分级图</a></p></div><p class="reading-nav"><a href="../read/lesson-04-safety.html">驾驶注意力、车况约束与规范边界 ›</a></p></article></div></main><footer class="foot">HMI 交互设计学习与作品集 <a href="../evidence.html">来源与口径</a></footer></body></html>
