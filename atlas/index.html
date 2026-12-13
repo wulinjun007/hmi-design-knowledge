@@ -393,15 +393,11 @@ footer .shell{gap:14px;font-size:13px}footer span{margin:0;width:52%}dialog{widt
    "name": "中国重汽成都王牌",
    "city": "成都",
    "topic": "商用车任务与模式",
-   "fact": "校招转载提及运输、休憩等模式和仪表中控设计。重汽产品覆盖工程建设及物流，社招门槛和具体报价尚待核实。",
+   "fact": "成都王牌的历史校招转载提及运输、休憩等模式和仪表中控设计。该样本不能说明社招门槛和具体报价。",
    "urls": [
     [
      "校招简章转载",
      "https://www.shushuqiuzhi.com/article/210578"
-    ],
-    [
-     "中国重汽产品介绍",
-     "https://lvyes.sinotruk.com/sinotruk/syx/index.html"
     ]
    ],
    "case": 3,
@@ -621,15 +617,15 @@ footer .shell{gap:14px;font-size:13px}footer span{margin:0;width:52%}dialog{widt
    "平台接口依赖车型配置，不能仅从车速猜测权限。"
   ],
   [
-   "Volvo · EX90 英国版手册",
-   "https://www.volvocars.com/static/support-content/pdfs/uk_en-GB_ex90_2026_UM_e207a229e8b4ccfb61f1b9c9a6b4ca37.pdf#page=52",
+   "Kia · SP2 美国版手册",
+   "https://ownersmanual.kia.com/full_webhelp/SP2/2026/en_US/topics/chapter4_23.html",
    "HUD 不可见时",
-   "对照 2026 车型手册 3.1.3，列出强光、坐姿、偏光镜等条件。遮住 HUD 后，检查核心信息在仪表上是否仍能找到。",
+   "对照 2026 手册的 Head-Up Display 一节，列出光照、遮挡、偏光镜等条件。遮住 HUD 后，检查核心信息在仪表上是否仍能找到。",
    "特定年款、市场和配置的产品事实，不泛化到其他车辆。"
   ],
   [
    "Euro NCAP · Driver Engagement",
-   "https://www.euroncap.com/media/91704/euro-ncap-protocol-safe-driving-driver-engagement-v11.pdf#page=21",
+   "https://cdn.euroncap.com/cars/assets/euro_ncap_protocol_safe_driving_driver_engagement_v11_a30e874152.pdf#page=21",
    "控件如何被识别",
    "查阅 v1.1 的 General Vehicle Controls。标出常用操作的触达位置和相邻控件间隔，设计辨识与误触对照测试。",
    "欧洲评价协议的特定版本，不能用来宣称符合中国法规或已通过评级。"
@@ -962,7 +958,7 @@ $('#ratings').innerHTML=join(ratings.map(([t],i)=>'<div class="rating"><span>'+t
 $$('.rating').forEach((r,i)=>r.querySelectorAll('button').forEach((b,j)=>b.onclick=()=>{scores[i]=j;r.querySelectorAll('button').forEach((el,k)=>el.setAttribute('aria-pressed',k===j));score();persist()}));score();
 const sheet=$('#sheet'),inside=$('#inside'),title=(tag,t)=>'<div class="tag">'+tag+'</div><h2 id="sheetTitle">'+t+'</h2>';
 const hotspots=[
-['仪表里的信息，谁先出现？','仪表','假如导航即将转向，副驾同时调温。先在驾驶者面前只保留需要扫读的驾驶信息，把调温结果留在中控。','挡住中控再看一次仪表，读者能否分辨当前状态和下一步导航？再将次要提示插入，检查主读数是否被挤动。','给一张驾驶视角截图加上信息优先级、出现条件与退出条件。视距、反光和方向盘遮挡留给样机验证。','https://www.volvocars.com/static/support-content/pdfs/uk_en-GB_ex90_2026_UM_e207a229e8b4ccfb61f1b9c9a6b4ca37.pdf#page=52','EX90 显示说明'],
+['仪表里的信息，谁先出现？','仪表','假如导航即将转向，副驾同时调温。先在驾驶者面前只保留需要扫读的驾驶信息，把调温结果留在中控。','挡住中控再看一次仪表，读者能否分辨当前状态和下一步导航？再将次要提示插入，检查主读数是否被挤动。','给一张驾驶视角截图加上信息优先级、出现条件与退出条件。视距、反光和方向盘遮挡留给样机验证。','https://ownersmanual.kia.com/full_webhelp/SP2/2026/en_US/topics/chapter4_23.html','起亚 HUD 说明'],
 ['中控把任务留在哪里？','中控','副驾正在看地图时用语音调温。只在温控区反馈请求状态，地图的位置、缩放和已选目的地暂时保留。','在请求发出后切走页面，再模拟回执晚到。回来时地图上下文应能恢复，温度以最新有效确认值为准。','把屏幕录像、事件顺序与界面变化放在同一条时间轴上，标明界面销毁与数据保留的边界。',world[1][1],'Google 车载设计原则'],
 ['灯光能替谁说话？','氛围灯','给“助手已听到”一次短暂的环境反馈。将目标、等待与结果保留在屏幕，避免用户把光带亮起理解成指令已经生效。','在强光、关灯和关闭动效三种条件下重走同一任务。如果没有灯就不知道是否成功，关键状态仍缺少可靠表达。','用分镜标注触发、持续、打断和复位。普通反馈让位给更重要的信息，相关优先顺序需在车型上确认。',jobs[1][6],'长安多通道交互岗位']
 ];
